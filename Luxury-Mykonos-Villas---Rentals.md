@@ -2,7 +2,7 @@
 
 You are about to make all the necessary arrangements about your summer vacations with your best friends and you feel excited.  You had a serious talk about the all the possible destinations, and you all agreed to spend your summer days off in Mykonos.
 
-You booked your flight tickets, you packed your things and you are headed to the airport.  In a few hours you are about to land in Mykonos, and the very first thing you notice is the rich and shinny light of the sun, which magicaly put a smile on your face.
+You booked your flight tickets, you packed your things and you are headed to the airport.  In a few hours you are about to land in [Mykonos](https://www.greeka.com/cyclades/mykonos/), and the very first thing you notice is the rich and shinny light of the sun, which magicaly put a smile on your face.
 
 After a few minutes you and your friends were on your way to the villa that you have booked.  You are feeling both eager, and nervous at the same time, as this is your first time in a villa, and it was your suggestion to try it in the first place.
 
@@ -12,7 +12,7 @@ The gate is opened for you by the stuff of the property, and a welcome drink is 
 
 Your things are properly put in the closet before you and your friends finish the drink.  It is time to explore the house from the outdoor to the inside.
 
-The first thing you notice after the emblematic pool is the jacuzzi, and the colourful well maintained garden which surounds the house.  The lounge area is a few steps away, while your favorite music sounds perfectly out of the high teck sound system that the villa includes.
+The first thing you notice after the emblematic pool is the jacuzzi, and the colourful well maintained garden which surounds the house.  The lounge area is a few steps away, while your favorite music sounds perfectly out of the high teck sound system that the villa includes. [Divine Property](https://divineproperty.com/luxury-mykonos-villas) is the best option when it comes to renting villas in Mykonos. Trust me, you won't be disappointed.
 
 In a corner of the lounge-dining area you can see the barbeque, ready for your famous burgers.
 
