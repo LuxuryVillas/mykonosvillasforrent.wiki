@@ -16,7 +16,7 @@ The first thing you notice after the emblematic pool is the jacuzzi, and the col
 
 In a corner of the lounge-dining area you can see the barbeque, ready for your famous burgers.
 
-When inside the property, you first notice the earth tone surfaces, and the minimaly designed furniture.  An impressive sense of eleganse is evident all over. 
+When inside the property, you first notice the earth tone surfaces, and the minimaly designed furniture.  An impressive sense of eleganse is evident all over. We can all understand that [luxurious villas in Mykonos](https://medium.com/@divine.propert/rent-luxury-villas-in-mykonos-8843ffae0df6) would not just some random big houses with pools. They pay close attention to the details and that shows as a result of the great reviews the customers leave as they enjoyed that much their stay there.
 
 Parenthetically, you are six friends ready to live the Mykonian vibe with its cosmopolitan atmosphere, while enjoying the balance that the relaxation of a private villa of top quality offers.
 
